@@ -1,0 +1,18 @@
+{
+    "supported_coins": {
+        "bitcoin": {"id": "bitcoin", "name": "Bitcoin", "ticker": "BTC"},
+        "btc": {"id": "bitcoin", "name": "Bitcoin", "ticker": "BTC"},
+        "ethereum": {"id": "ethereum", "name": "Ethereum", "ticker": "ETH"},
+        "eth": {"id": "ethereum", "name": "Ethereum", "ticker": "ETH"},
+        "cardano": {"id": "cardano", "name": "Cardano", "ticker": "ADA"},
+        "ada": {"id": "cardano", "name": "Cardano", "ticker": "ADA"},
+        "dogecoin": {"id": "dogecoin", "name": "Dogecoin", "ticker": "DOGE"},
+        "doge": {"id": "dogecoin", "name": "Dogecoin", "ticker": "DOGE"}
+    },
+    "sustainability_data": {
+        "bitcoin": {"energy_use": "High", "score": 0.3},
+        "ethereum": {"energy_use": "Low", "score": 0.8},
+        "cardano": {"energy_use": "Low", "score": 0.9},
+        "dogecoin": {"energy_use": "High", "score": 0.2}
+    }
+}

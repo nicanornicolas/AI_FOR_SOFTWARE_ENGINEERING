@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+coinbot/__init__.py
+coinbot/api_client.py
+coinbot/bot.py
+coinbot/config.py
+coinbot/nlp_processor.py
+coinbot/rules_engine.py
+cointrail.egg-info/PKG-INFO
+cointrail.egg-info/SOURCES.txt
+cointrail.egg-info/dependency_links.txt
+cointrail.egg-info/requires.txt
+cointrail.egg-info/top_level.txt
+tests/test_api_client.py
+tests/test_nlp_processor.py
+tests/test_rules_engine.py

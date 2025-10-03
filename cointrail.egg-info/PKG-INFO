@@ -1,0 +1,55 @@
+Metadata-Version: 2.4
+Name: cointrail
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: nltk>=3.9.2
+Requires-Dist: requests>=2.32.5
+Provides-Extra: dev
+Requires-Dist: pytest>=8.4.2; extra == "dev"
+Requires-Dist: requests-mock>=1.12.1; extra == "dev"
+
+# CoinBot - A Crypto Advisor Chatbot
+
+This is a rule-based chatbot that provides cryptocurrency investment advice based on real-time profitability and sustainability metrics.
+
+## Features
+
+- **Real-Time Data:** Pulls live market data from the CoinGecko API.
+- **Natural Language Input:** Understands simple user queries like "tell me about bitcoin".
+- **Personality Driven:** Friendly and engaging user interaction.
+- **Ethics Focused:** Includes a clear risk disclaimer with every piece of advice.
+
+## Setup
+
+1.  **Clone the repository:**
+    ```bash
+    git clone <your-repo-url>
+    cd coinbot_project
+    ```
+
+2.  **Create a virtual environment (recommended):**
+    ```bash
+    python -m venv venv
+    source venv/bin/activate  # On Windows, use `venv\Scripts\activate`
+    ```
+
+3.  **Install the required libraries:**
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+4.  **Download NLTK data:**
+    Run Python in your terminal and execute the following commands once:
+    ```python
+    import nltk
+    nltk.download('punkt')
+    nltk.download('stopwords')
+    ```
+
+## Running the Bot
+
+To start the chatbot, run the `main.py` file from the root directory:
+```bash
+python main.py
